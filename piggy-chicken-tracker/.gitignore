@@ -1,0 +1,5 @@
+node_modules
+dist
+piggy_chicken.db
+.DS_Store
+*.log
